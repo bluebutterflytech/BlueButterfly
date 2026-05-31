@@ -1,0 +1,6 @@
+{
+  "name": "Blue Butterfly",
+  "description": "Premium Full-Stack Luxury Fashion & Streetwear Ecommerce Site",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
